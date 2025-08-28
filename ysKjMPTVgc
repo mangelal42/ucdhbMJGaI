@@ -1,0 +1,9 @@
+```python
+import random
+
+options = ["Heads", "Tails"]
+
+for _ in range(10):
+    result = random.choice(options)
+    print(result)
+```
